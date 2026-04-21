@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Test Shop</title>
+
+  <!-- Google Tag Manager - REPLACE GTM-P6G7WVQX with your GTM ID -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-P6G7WVQX');</script>
+  <!-- End Google Tag Manager -->
+
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f5f5f5; }
+    nav { background: #333; padding: 15px 30px; }
+    nav a { color: white; text-decoration: none; margin-right: 20px; font-size: 16px; }
+    nav a:hover { color: #ffcc00; }
+    .hero { background: #4285f4; color: white; padding: 80px 30px; text-align: center; }
+    .hero h1 { font-size: 48px; margin: 0; }
+    .hero p { font-size: 20px; margin-top: 10px; }
+    .hero button { margin-top: 20px; padding: 15px 30px; background: #ffcc00; border: none; font-size: 18px; cursor: pointer; border-radius: 5px; }
+    .products { display: flex; gap: 20px; padding: 40px 30px; justify-content: center; flex-wrap: wrap; }
+    .card { background: white; border-radius: 10px; padding: 20px; width: 200px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    .card h3 { margin: 10px 0; }
+    .card button { background: #4285f4; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; width: 100%; }
+    footer { background: #333; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P6G7WVQX"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="hero">
+    <h1>Welcome to My Test Shop! 🛒</h1>
+    <p>Best products at best prices</p>
+    <button onclick="alert('Button clicked! GA4 will track this!')">Shop Now</button>
+  </div>
+
+  <div class="products">
+    <div class="card">
+      <h3>Product 1</h3>
+      <p>₹999</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="card">
+      <h3>Product 2</h3>
+      <p>₹1499</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="card">
+      <h3>Product 3</h3>
+      <p>₹2999</p>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 My Test Shop | Made for GA4 Practice</p>
+  </footer>
+
+</body>
+</html>
